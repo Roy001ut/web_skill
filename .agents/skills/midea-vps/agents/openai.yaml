@@ -1,0 +1,4 @@
+interface:
+  display_name: "Midea VPS"
+  short_description: "直连中立云 VPS/container webtty 并执行只读诊断命令"
+  default_prompt: "Use midea-cookie to source fresh bizgw-cloud.midea.com cookies, then run the Midea VPS direct backend WSS executor for bounded diagnostic shell commands without printing secrets."

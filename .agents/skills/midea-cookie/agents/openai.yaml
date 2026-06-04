@@ -1,0 +1,4 @@
+interface:
+  display_name: "Midea Cookie"
+  short_description: "读取本机浏览器中的 Midea 会话 Cookie"
+  default_prompt: "Use the bundled cookie reader to fetch browser-backed Midea session cookies for the requested domain, then hand the cookie header to the calling Midea skill without printing the full secret."
